@@ -1,0 +1,11 @@
+name,email,age,department
+  john doe  ,john@deloitte.com,28,Engineering
+JANE SMITH,jane.smith@ibm.com,  34  ,Consulting
+,missing.name@example.com,25,HR
+rahul kumar,not-an-email,30,Finance
+  Priya Mehta  ,priya@example.com,17,Engineering
+Arjun Rao,arjun@example.com,45,Consulting
+sonia gupta,sonia@test.com,200,HR
+  ,  ,  ,
+dev sharma,dev@company.com,29,Engineering
+meera nair,meera@office.org,38,Finance
