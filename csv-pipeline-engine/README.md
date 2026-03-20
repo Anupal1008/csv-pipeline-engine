@@ -123,6 +123,3 @@ pipeline.addProcessor(new PhoneValidator());
 // Done — no other changes needed.
 ```
 
-## License
-
-Open source — MIT License.
